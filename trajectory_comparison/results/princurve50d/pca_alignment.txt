@@ -1,0 +1,5 @@
+PC1 sign flipped to match stored scores: True
+PC2 sign flipped to match stored scores: False
+PC1-PC2 max abs difference: 2.71911e-06
+PC1-PC2 relative difference: 1.2723e-08
+variance PC1-PC3: 28.728%, 9.769%, 8.260%

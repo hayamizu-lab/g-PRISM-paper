@@ -1,0 +1,47 @@
+monocle3 1.4.27
+R 4.6.1
+norm_method: none
+scaling: TRUE
+num_dim: 50
+use_genes: all
+size_factors: 1 (no second size-factor normalization)
+roots: Day0 cells
+n_root_cells: 4498
+n_finite_pseudotime: 15298
+flipped: FALSE
+correlation_with_TUBB1_minus_HMGA1: 0.620885391314518
+day0_projection_q90: -5.17102784635676
+other_projection_q10: 0.0875256807790395
+preprocess_cds internal set.seed: 2016
+reduce_dimension internal set.seed: 2016
+cluster_cells random_seed: 42 (function default)
+learn_graph use_partition: TRUE (function default)
+learn_graph close_loop: TRUE (function default)
+plot_cells norm_method: log (function default; no genes were colored)
+n_partitions: 5
+n_clusters: 11
+n_raw_na: 0
+n_raw_infinite: 0
+n_raw_zero: 99
+umap1_split: 2.38955758638856
+day0_on_high_umap1: TRUE
+n_day0_on_other_side: 62
+n_nonday0_other_side_pseudotime_below_0.5: 1828
+graph UMAP vertices=296 edges=293 has_cycle=TRUE
+partition_count 1 Day0 118
+partition_count 2 Day0 4254
+partition_count 3 Day0 1
+partition_count 4 Day0 108
+partition_count 5 Day0 17
+partition_count 1 Day2 4818
+partition_count 2 Day2 39
+partition_count 3 Day2 511
+partition_count 4 Day2 0
+partition_count 5 Day2 3
+partition_count 1 Day3 5084
+partition_count 2 Day3 32
+partition_count 3 Day3 310
+partition_count 4 Day3 0
+partition_count 5 Day3 3
+warning: The nearest neighbors includes the point itself, k must be smaller than
+the total number of points - 1 (all other points) - 1 (itself)! Total number of points is 23

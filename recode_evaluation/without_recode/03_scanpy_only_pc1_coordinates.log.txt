@@ -1,0 +1,13 @@
+input: data/hiPSC-imMKCL/03_scanpy_only.pickle
+pca: gprism.core.tab1.pca.run_pca
+centering: True
+scaling: True
+n_components: 2
+variance_ratio_pc1: 0.04480766
+variance_ratio_pc2: 0.01176810
+pc1_immaturity_gene: HMGA1
+pc1_maturity_gene: TUBB1
+pc1_flipped: True
+n_cells: 15298
+n_genes: 21802
+csv: recode_evaluation/without_recode/03_scanpy_only_pc1_coordinates.csv

@@ -1,0 +1,46 @@
+princurve 2.1.6
+input: g-PRISM PC1-PC20 scores, not scaled again
+plotted curve: PC1 and PC2 coordinates of the 20-dimensional curve
+start: package default (first principal component of the score matrix)
+thresh: 0.001 (default)
+smooth_spline maxit: 100 (thresh unchanged; 10 iterations did not converge in 20 dimensions)
+lowess maxit: 50 (thresh and stretch unchanged)
+stretch: 2 (default)
+smoothers: smooth_spline, lowess
+periodic_lowess: not used (closed curve)
+smooth_spline maxit: 100
+smooth_spline trace: Starting curve---distance^2: 1.537501e+12
+smooth_spline trace: Iteration 1---distance^2: 81675220
+smooth_spline trace: Iteration 2---distance^2: 78617319
+smooth_spline trace: Iteration 3---distance^2: 75521468
+smooth_spline trace: Iteration 4---distance^2: 71901371
+smooth_spline trace: Iteration 5---distance^2: 69102879
+smooth_spline trace: Iteration 6---distance^2: 68169464
+smooth_spline trace: Iteration 7---distance^2: 67770031
+smooth_spline trace: Iteration 8---distance^2: 67416512
+smooth_spline trace: Iteration 9---distance^2: 66888314
+smooth_spline trace: Iteration 10---distance^2: 66382339
+smooth_spline trace: Iteration 11---distance^2: 66021871
+smooth_spline trace: Iteration 12---distance^2: 65694639
+smooth_spline trace: Iteration 13---distance^2: 65424336
+smooth_spline trace: Iteration 14---distance^2: 65197648
+smooth_spline trace: Iteration 15---distance^2: 64960848
+smooth_spline trace: Iteration 16---distance^2: 64700358
+smooth_spline trace: Iteration 17---distance^2: 64451455
+smooth_spline trace: Iteration 18---distance^2: 64323073
+smooth_spline trace: Iteration 19---distance^2: 64310339
+smooth_spline converged: TRUE
+smooth_spline num_iterations: 19
+smooth_spline flipped: FALSE
+smooth_spline correlation_with_TUBB1_minus_HMGA1: 0.675483453118444
+lowess maxit: 50
+lowess trace: Starting curve---distance^2: 1.537501e+12
+lowess trace: Iteration 1---distance^2: 88862329
+lowess trace: Iteration 2---distance^2: 87891403
+lowess trace: Iteration 3---distance^2: 87369498
+lowess trace: Iteration 4---distance^2: 87181111
+lowess trace: Iteration 5---distance^2: 87138822
+lowess converged: TRUE
+lowess num_iterations: 5
+lowess flipped: FALSE
+lowess correlation_with_TUBB1_minus_HMGA1: 0.923808092009871

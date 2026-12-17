@@ -1,0 +1,56 @@
+slingshot 2.20.0
+mclust 6.1.3
+R 4.6.1
+pca: irlba truncated SVD, nv = 2
+pca center: TRUE
+pca scale.: FALSE
+irlba 2.4.1
+irlba_tol: 1e-07 (irlba default)
+irlba_iter: 2
+irlba_mprod: 68
+pca reused across seeds: TRUE
+prcomp_test_score_error: 8.4595129e-15
+pc1_relative_residual: 1.4599797e-14
+pc2_relative_residual: 6.3788955e-15
+two_start_pc1_relative_rmse: 6.1765272e-15
+two_start_pc2_relative_rmse: 2.2108671e-14
+pca_variance_PC1: 0.535864
+pca_variance_PC2: 0.10271
+cluster count: not specified; BIC inside mclust
+seeds: 1, 2, 3, 4, 5
+native pseudotime colors: slingshot's own pseudotime, before TUBB1-HMGA1 orientation
+native pseudotime missing cells: grey80
+native curves: lines(SlingshotDataSet), every lineage on each pseudotime panel
+native clusters: RColorBrewer Set1 and lines(type = 'lineages')
+native point cex: 0.25
+day-colored immature-left figure: not drawn; the command is logged per seed
+seed: 1
+mclust_G: 9
+mclust_modelName: VVV
+mclust_G_search: default 1:9
+n_lineages: 2
+later_day_curve_command: scripts/TI_comparison/plot_comparison.py embedding --coords scripts/TI_comparison/output/v2/slingshot/seed_1/pca_scores.csv --output scripts/TI_comparison/output/v2/slingshot/seed_1/curves_immature_left.png --x-column PC1 --y-column PC2 --x-label PC 1 --y-label PC 2 --color day --title Sampling Day --flip-x immature-left --flip-y pc2-density --curve scripts/TI_comparison/output/v2/slingshot/seed_1/lineage_1_curve.csv --curve scripts/TI_comparison/output/v2/slingshot/seed_1/lineage_2_curve.csv
+seed: 2
+mclust_G: 9
+mclust_modelName: VVV
+mclust_G_search: default 1:9
+n_lineages: 1
+later_day_curve_command: scripts/TI_comparison/plot_comparison.py embedding --coords scripts/TI_comparison/output/v2/slingshot/seed_2/pca_scores.csv --output scripts/TI_comparison/output/v2/slingshot/seed_2/curves_immature_left.png --x-column PC1 --y-column PC2 --x-label PC 1 --y-label PC 2 --color day --title Sampling Day --flip-x immature-left --flip-y pc2-density --curve scripts/TI_comparison/output/v2/slingshot/seed_2/lineage_1_curve.csv
+seed: 3
+mclust_G: 9
+mclust_modelName: VVV
+mclust_G_search: default 1:9
+n_lineages: 1
+later_day_curve_command: scripts/TI_comparison/plot_comparison.py embedding --coords scripts/TI_comparison/output/v2/slingshot/seed_3/pca_scores.csv --output scripts/TI_comparison/output/v2/slingshot/seed_3/curves_immature_left.png --x-column PC1 --y-column PC2 --x-label PC 1 --y-label PC 2 --color day --title Sampling Day --flip-x immature-left --flip-y pc2-density --curve scripts/TI_comparison/output/v2/slingshot/seed_3/lineage_1_curve.csv
+seed: 4
+mclust_G: 9
+mclust_modelName: VVV
+mclust_G_search: default 1:9
+n_lineages: 2
+later_day_curve_command: scripts/TI_comparison/plot_comparison.py embedding --coords scripts/TI_comparison/output/v2/slingshot/seed_4/pca_scores.csv --output scripts/TI_comparison/output/v2/slingshot/seed_4/curves_immature_left.png --x-column PC1 --y-column PC2 --x-label PC 1 --y-label PC 2 --color day --title Sampling Day --flip-x immature-left --flip-y pc2-density --curve scripts/TI_comparison/output/v2/slingshot/seed_4/lineage_1_curve.csv --curve scripts/TI_comparison/output/v2/slingshot/seed_4/lineage_2_curve.csv
+seed: 5
+mclust_G: 9
+mclust_modelName: VVV
+mclust_G_search: default 1:9
+n_lineages: 2
+later_day_curve_command: scripts/TI_comparison/plot_comparison.py embedding --coords scripts/TI_comparison/output/v2/slingshot/seed_5/pca_scores.csv --output scripts/TI_comparison/output/v2/slingshot/seed_5/curves_immature_left.png --x-column PC1 --y-column PC2 --x-label PC 1 --y-label PC 2 --color day --title Sampling Day --flip-x immature-left --flip-y pc2-density --curve scripts/TI_comparison/output/v2/slingshot/seed_5/lineage_1_curve.csv --curve scripts/TI_comparison/output/v2/slingshot/seed_5/lineage_2_curve.csv

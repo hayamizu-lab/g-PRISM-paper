@@ -1,0 +1,27 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Large matrices and R objects (not stored on GitHub)
+*.pickle
+*.h5ad
+*.h5
+*.rds
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Virtual environments
+.venv
+venv*
+ENV/
+
+# Trajectory comparison intermediate data and local R library
+# (renv.lock and renv/activate.R stay tracked; precomputed figures/tables live in trajectory_comparison/results/)
+trajectory_comparison/data/
+trajectory_comparison/output/
+trajectory_comparison/renv/library/
+trajectory_comparison/renv/staging/
+trajectory_comparison/renv/sandbox/

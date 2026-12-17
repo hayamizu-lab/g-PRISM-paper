@@ -1,0 +1,45 @@
+princurve 2.1.6
+input: g-PRISM PC1-PC2 scores, not scaled again
+start: package default (first principal component of the score matrix)
+thresh: 0.001 (default)
+smooth_spline maxit: 10 (default)
+lowess maxit: 50 (thresh and stretch unchanged)
+stretch: 2 (default)
+smoothers: smooth_spline, lowess
+periodic_lowess: not used (closed curve)
+smooth_spline maxit: 10
+smooth_spline trace: Starting curve---distance^2: 363914217847
+smooth_spline trace: Iteration 1---distance^2: 22641042
+smooth_spline trace: Iteration 2---distance^2: 14414846
+smooth_spline trace: Iteration 3---distance^2: 8656523
+smooth_spline trace: Iteration 4---distance^2: 6695927
+smooth_spline trace: Iteration 5---distance^2: 6028846
+smooth_spline trace: Iteration 6---distance^2: 5871672
+smooth_spline trace: Iteration 7---distance^2: 5839852
+smooth_spline trace: Iteration 8---distance^2: 5841599
+smooth_spline converged: TRUE
+smooth_spline num_iterations: 8
+smooth_spline flipped: FALSE
+smooth_spline correlation_with_TUBB1_minus_HMGA1: 0.720105261368377
+lowess maxit: 50
+lowess trace: Starting curve---distance^2: 363914217847
+lowess trace: Iteration 1---distance^2: 26026214
+lowess trace: Iteration 2---distance^2: 24899653
+lowess trace: Iteration 3---distance^2: 23609018
+lowess trace: Iteration 4---distance^2: 22159307
+lowess trace: Iteration 5---distance^2: 20361921
+lowess trace: Iteration 6---distance^2: 18206590
+lowess trace: Iteration 7---distance^2: 15774342
+lowess trace: Iteration 8---distance^2: 13664552
+lowess trace: Iteration 9---distance^2: 12135306
+lowess trace: Iteration 10---distance^2: 11189869
+lowess trace: Iteration 11---distance^2: 10753699
+lowess trace: Iteration 12---distance^2: 10518116
+lowess trace: Iteration 13---distance^2: 10419861
+lowess trace: Iteration 14---distance^2: 10378255
+lowess trace: Iteration 15---distance^2: 10357297
+lowess trace: Iteration 16---distance^2: 10353872
+lowess converged: TRUE
+lowess num_iterations: 16
+lowess flipped: FALSE
+lowess correlation_with_TUBB1_minus_HMGA1: 0.769244656507401

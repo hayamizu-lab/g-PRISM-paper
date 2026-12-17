@@ -1,0 +1,47 @@
+=== g-PRISM Analysis Settings and Result Summary ===
+Date: 2026-12-13 18:25:58
+
+[Input data]
+Input file: GSE203375_norm_counts_TPM.csv
+Data type: Other
+Matrix orientation: Row: cell, Col: gene
+Matrix size: 50 cells / 16383 genes
+
+[Preprocessing setting]
+QC - Exclude cells by gene count: OFF (min=200, max=8500)
+QC - Exclude cells by MT%: OFF (max=20.0%)
+Gene filtering: OFF (min_cells=3)
+Library size scaling: ON
+Log transformation (log₂(1+value)): ON
+Random sampling: OFF (n=2000)
+
+[Preprocessing result]
+Matrix size after preprocessing: 50 cells / 16383 genes
+
+[PCA and PC1 direction determination setting]
+Z-score standardization: Centering ON, Scaling ON
+Immaturity marker: HMGA1
+Maturity marker: TNNT2
+
+[PCA and PC1 direction determination result]
+PC1: 30.8%
+PC2: 11.4%
+PC1 direction: as inferred
+
+[Tab 3: Global Dynamics Map setting]
+Ignore near-zero points: OFF (threshold=1.0%)
+Classification method: B (Circular)
+Method B thresholds: Weak trend bottom 50%, Transient top 90%, Linear bottom 10%
+Circle size thresholds: top 3%, Lower cutoff P0, Upper cutoff P100, area ∝ range
+Annotation genes: SOX2, NANOG, POU5F1, TBXT, MSX1, GATA4, TNNT2, NKX2-5, HMGA1, VRTN, FGF17, SP5, TGFBR2, STAT3, MYL2, MTUS1, TNS1, IRX4, LAMA4, VCAM1, MYH6, SMARCD3, WLS, TBX2, TGFB2, CAB39L, COL2A1, RARB, ZFPM2, DES, PPIC, FZD1, C4A, C4B, CHRM2, HAND2, ANKRD1, SYNPO2L, AHNAK, VSNL1, SPOCK2, MFSD6, OGN, FBLN5, PHLDB2
+
+[Tab 3: Global Dynamics Map result]
+Decelerated decrease: 1353/16383
+Transient decrease: 239/16383
+Accelerated increase: 1688/16383
+Linear decrease: 435/16383
+Weak trend: 8192/16383
+Linear increase: 384/16383
+Accelerated decrease: 1699/16383
+Transient increase: 580/16383
+Decelerated increase: 1813/16383

@@ -1,0 +1,25 @@
+imMKCL senescence score and immune score
+Date: 2026-12-14T23:05:54
+Denoised counts: 04_qc_recode_10x_denoised.pickle
+Day labels checked against: 02_qc_filtered.h5ad
+Shape: 15298 cells x 15917 genes
+Size factor: 17729.058594 (1 d.p. 17729.1)
+Scaling: library size to the median, then log2(x+1). No z-score.
+QC filters: off
+Scanpy: 1.12.1
+NumPy: 2.4.6
+pandas: 2.3.3
+SciPy: 1.17.1
+score_genes: ctrl_size=100, n_bins=25, random_state=1, use_raw=False, ctrl_as_ref=True
+Each score draws its own control genes. Scores are computed once on all cells.
+Senescence score genes: CDKN1A, CDKN2A, TNF, IL6ST, SERPINE2, GADD45A, S100A11
+Immune score genes: ISG15, CCL5, IFI27, IFI6, IFIT3, IFITM3, RALB, RSAD2
+Senescence control genes: 500
+Immune control genes: 599
+Control genes used by both scores: 40
+Cell sets: Day0; Day2; Day3; Day2 and Day3 pooled; all cells.
+Main result: Pearson r. The table also has Spearman r and both p-values.
+P-values treat cells as independent. A small r can still have a small p-value.
+Score check atol: 1e-08
+Max abs senescence-score difference: 0.000e+00
+Max abs immune-score difference: 0.000e+00

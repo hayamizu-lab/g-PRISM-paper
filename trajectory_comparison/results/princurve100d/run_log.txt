@@ -1,0 +1,61 @@
+princurve 2.1.6
+dimensions: 100
+input: g-PRISM PC1-PC100 scores, not scaled again
+plotted curve: PC1 and PC2 coordinates of the 100-dimensional curve
+start: package default (first principal component of the score matrix)
+thresh: 0.001
+stretch: 2
+maxit: 100
+time_limit_seconds: 1800
+time_limit: 30 minutes wall clock per curve fit
+smoothers: smooth_spline, lowess
+periodic_lowess: not used (closed curve)
+PC1 sign flipped to match stored scores: True
+PC2 sign flipped to match stored scores: False
+PC1-PC2 max abs difference: 2.71912e-06
+PC1-PC2 relative difference: 1.2723e-08
+variance PC1-PC3: 28.728%, 9.769%, 8.260%
+smooth_spline start: 2026-10-18 13:50:05 JST
+smooth_spline end: 2026-10-18 14:12:48 JST
+smooth_spline elapsed_seconds: 1363.431
+smooth_spline maxit: 100
+smooth_spline trace: Starting curve---distance^2: 2.375793e+12
+smooth_spline trace: Iteration 1---distance^2: 136077565
+smooth_spline trace: Iteration 2---distance^2: 133089195
+smooth_spline trace: Iteration 3---distance^2: 130256838
+smooth_spline trace: Iteration 4---distance^2: 126969835
+smooth_spline trace: Iteration 5---distance^2: 123948333
+smooth_spline trace: Iteration 6---distance^2: 122806145
+smooth_spline trace: Iteration 7---distance^2: 122354210
+smooth_spline trace: Iteration 8---distance^2: 122010447
+smooth_spline trace: Iteration 9---distance^2: 121552618
+smooth_spline trace: Iteration 10---distance^2: 121002819
+smooth_spline trace: Iteration 11---distance^2: 120621464
+smooth_spline trace: Iteration 12---distance^2: 120290734
+smooth_spline trace: Iteration 13---distance^2: 120004436
+smooth_spline trace: Iteration 14---distance^2: 119768570
+smooth_spline trace: Iteration 15---distance^2: 119536453
+smooth_spline trace: Iteration 16---distance^2: 119301890
+smooth_spline trace: Iteration 17---distance^2: 119064027
+smooth_spline trace: Iteration 18---distance^2: 118904499
+smooth_spline trace: Iteration 19---distance^2: 118869132
+smooth_spline converged: TRUE
+smooth_spline num_iterations: 19
+smooth_spline stop_reason: converged
+smooth_spline correlation_with_TUBB1_minus_HMGA1: 0.67641010699017
+smooth_spline flipped: FALSE
+lowess start: 2026-10-18 14:12:58 JST
+lowess end: 2026-10-18 14:18:46 JST
+lowess elapsed_seconds: 348.031
+lowess maxit: 100
+lowess trace: Starting curve---distance^2: 2.375793e+12
+lowess trace: Iteration 1---distance^2: 143539813
+lowess trace: Iteration 2---distance^2: 142547531
+lowess trace: Iteration 3---distance^2: 142037441
+lowess trace: Iteration 4---distance^2: 141870629
+lowess trace: Iteration 5---distance^2: 141804269
+lowess converged: TRUE
+lowess num_iterations: 5
+lowess stop_reason: converged
+lowess correlation_with_TUBB1_minus_HMGA1: 0.923547801508124
+lowess flipped: FALSE

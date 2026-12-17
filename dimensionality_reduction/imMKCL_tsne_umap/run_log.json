@@ -1,0 +1,69 @@
+{
+  "input_file": "data/hiPSC-imMKCL/04_recode_external_sfscaling_log2.h5ad",
+  "n_cells": 15298,
+  "n_genes": 15917,
+  "preprocessing": "z-score standardization (scanpy sc.pp.scale, zero_center=True)",
+  "pca": {
+    "method": "scanpy sc.tl.pca",
+    "n_comps": 50,
+    "random_state": 0,
+    "variance_ratio_pc1": 0.2872781455516815,
+    "variance_ratio_pc2": 0.0976940467953682
+  },
+  "tsne": {
+    "method": "scanpy sc.tl.tsne (backend: sklearn.manifold.TSNE)",
+    "n_pcs": 50,
+    "perplexity": 30.0,
+    "learning_rate": "auto",
+    "random_state": 0
+  },
+  "neighbors": {
+    "method": "scanpy sc.pp.neighbors",
+    "n_neighbors": 15,
+    "n_pcs": 50,
+    "metric": "euclidean",
+    "random_state": 0
+  },
+  "umap": {
+    "method": "scanpy sc.tl.umap (backend: umap-learn)",
+    "min_dist": 0.5,
+    "n_components": 2,
+    "random_state": 0
+  },
+  "axis_orientation": {
+    "pca": {
+      "axis1_flipped": true,
+      "axis2_flipped": true
+    },
+    "tsne": {
+      "axis1_flipped": true,
+      "axis2_flipped": false
+    },
+    "umap": {
+      "axis1_flipped": false,
+      "axis2_flipped": false
+    },
+    "axis1_rule": "infer_pc1_flip (mirror of core/tab1/pc1_direction.py): negate axis1 when corr(axis1, maturity - immaturity) < 0",
+    "axis2_rule": "infer_y_flip_by_skew (PCA only): negate axis2 when scipy.stats.skew(axis2) < 0"
+  },
+  "coloring": {
+    "batch_column": "batch",
+    "batch_colors": {
+      "Day0": "#0000FF",
+      "Day2": "#008000",
+      "Day3": "#FF0000"
+    },
+    "maturity_gene": "TUBB1",
+    "immaturity_gene": "HMGA1",
+    "gene_expression_source": "adata.raw.X (log1p-transformed, pre-z-score)"
+  },
+  "library_versions": {
+    "scanpy": "1.12.1",
+    "anndata": "0.12.13",
+    "umap-learn": "0.5.12",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.4.4",
+    "matplotlib": "3.10.9"
+  },
+  "timestamp": "2026-05-21T16:59:24.017646+00:00"
+}

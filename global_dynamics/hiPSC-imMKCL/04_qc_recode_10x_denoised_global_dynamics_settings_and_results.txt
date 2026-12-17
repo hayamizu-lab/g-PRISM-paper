@@ -1,0 +1,47 @@
+=== g-PRISM Analysis Settings and Result Summary ===
+Date: 2026-12-13 18:26:22
+
+[Input data]
+Input file: 04_qc_recode_10x_denoised.h5ad
+Data type: scRNA-seq
+Matrix orientation: Row: cell, Col: gene
+Matrix size: 15298 cells / 15917 genes
+
+[Preprocessing setting]
+QC - Exclude cells by gene count: OFF (min=200, max=8500)
+QC - Exclude cells by MT%: OFF (max=20.0%)
+Gene filtering: OFF (min_cells=3)
+Library size scaling: ON
+Log transformation (log₂(1+value)): ON
+Random sampling: OFF (n=2000)
+
+[Preprocessing result]
+Matrix size after preprocessing: 15298 cells / 15917 genes
+
+[PCA and PC1 direction determination setting]
+Z-score standardization: Centering ON, Scaling ON
+Immaturity marker: HMGA1
+Maturity marker: TUBB1
+
+[PCA and PC1 direction determination result]
+PC1: 28.7%
+PC2: 9.8%
+PC1 direction: as inferred
+
+[Tab 3: Global Dynamics Map setting]
+Ignore near-zero points: ON (threshold=1.0%)
+Classification method: B (Circular)
+Method B thresholds: Weak trend bottom 75%, Transient top 90%, Linear bottom 10%
+Circle size thresholds: top 4%, Lower cutoff P5, Upper cutoff P95, area ∝ range
+Annotation genes: GATA1, GATA2, NFE2, TUBB1, PF4, VWF, ZFPM1, NFE2L2, HMGA1, FLI1, KLF1, ITGA2B, GP1BA, GP9, MYC, BMI1, BCL2L1, PCNA, BUB1B, MCM7, CDC20, CDK4, ISG15, CCL5, RALB, CUX1, STAT1, IFITM3, CDKN2A, CDKN1A, CDKN2B, ZC3HAV1, CITED2
+
+[Tab 3: Global Dynamics Map result]
+Decelerated decrease: 767/15917
+Transient decrease: 11/15917
+Accelerated increase: 478/15917
+Linear decrease: 247/15917
+Weak trend: 11938/15917
+Linear increase: 151/15917
+Accelerated decrease: 1038/15917
+Transient increase: 387/15917
+Decelerated increase: 900/15917

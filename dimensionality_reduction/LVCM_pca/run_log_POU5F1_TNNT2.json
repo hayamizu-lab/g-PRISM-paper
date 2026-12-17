@@ -1,0 +1,50 @@
+{
+  "input_file": "data/hPSC-LV-CM/GSE203375_norm_counts_TPM.csv",
+  "n_samples": 50,
+  "n_genes": 16383,
+  "preprocessing": "library-size scaling (median total) + log2(x+1); gene filtering off; then gene-wise z-score inside PCA",
+  "pca": {
+    "method": "gprism.core.tab1.pca.run_pca",
+    "n_components": 2,
+    "centering": true,
+    "scaling": true,
+    "variance_ratio_pc1": 0.30822636461077213,
+    "variance_ratio_pc2": 0.11353044493599412
+  },
+  "axis_orientation": {
+    "pc1_flipped": true,
+    "pc2_flipped": true,
+    "pc1_immaturity_gene": "HMGA1",
+    "pc1_maturity_gene": "TNNT2",
+    "pc1_rule": "infer_pc1_flip: negate PC1 when corr(PC1, maturity - immaturity) < 0",
+    "pc2_rule": "infer_pc2_flip: negate PC2 when scipy.stats.skew(PC2) < 0"
+  },
+  "coloring": {
+    "sampling_day_title": "Sampling Day",
+    "sampling_day_colors": {
+      "0": "#1a4db8",
+      "2": "#0d8a84",
+      "4": "#3aa84a",
+      "6": "#8fbf2f",
+      "10": "#f0d020",
+      "15": "#f0b020",
+      "20": "#f08a18",
+      "40": "#e85a28",
+      "60": "#d62828"
+    },
+    "immaturity_gene": "POU5F1",
+    "maturity_gene": "TNNT2",
+    "gene_expression_source": "log2(x+1) after library-size scaling (pre-z-score)",
+    "gene_cmap": "viridis",
+    "point_size": 40.0
+  },
+  "figure": {
+    "path": "dimensionality_reduction/LVCM_pca/pca_1x3_POU5F1_TNNT2.png",
+    "figsize_in": [
+      13.5,
+      4.0
+    ],
+    "dpi": 300
+  },
+  "timestamp": "2026-10-15T10:16:42.634013+00:00"
+}
